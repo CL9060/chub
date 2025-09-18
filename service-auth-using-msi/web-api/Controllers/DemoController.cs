@@ -1,11 +1,12 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorize;
 
 namespace web_api.Controllers
 {
     [ApiController]
     [Route("/api/[controller]")]
-    public class DemoController : Controller
+    public class DemoController : ControllerBase
     {
         [HttpGet, Authorize(Startup.REQUIRE_DATA_READER_POLICY)]
         public dynamic GetData()

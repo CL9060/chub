@@ -13,11 +13,11 @@ namespace web_api
         public const string REQUIRE_DATA_WRITER_POLICY = "RequireDataWriter";
 
         // These are the names we gave our roles in the Azure AD app registration manifest
-        public const string DATA_READER_ROLE = "DEMO.DataReader";
-        public const string DATA_WRITER_ROLE = "DEMO.DataWriter";
+        public const string DATA_READER_ROLE = "Data.Reader";
+        public const string DATA_WRITER_ROLE = "Data.Writer";
 
-        public const string TENANT_ID = "my_tenant_id"; // Get this from the API app registration overview blade
-        public const string CLIENT_ID = "my_client_id"; // Get this from the API app registration overview blade
+        public const string TENANT_ID = "e45b638c-0fae-4d16-af15-158e4770f822"; // Get this from the API app registration overview blade
+        public const string CLIENT_ID = "e0811830-8c6d-45d1-b457-f5d4c0a836a9"; // Get this from the API app registration overview blade
 
         public Startup(IConfiguration configuration)
         {
